@@ -223,7 +223,7 @@
     <div class="overline">Клинический психолог · психотерапевт</div>
     <h1>Анна Баранова</h1>
     <figure class="hero-photo">
-      <img src="assets/images/anna.jpg" alt="Анна Баранова">
+      <img src="assets/images/anna.webp" alt="Анна Баранова" width="1200" height="900" fetchpriority="high" decoding="async">
       <figcaption>Индивидуальная и семейная психотерапия</figcaption>
     </figure>
     <div class="lead">
@@ -284,7 +284,7 @@
 
 <section class="nature-break" aria-label="Лесной пейзаж">
   <div class="nature-wrap">
-    <img src="assets/images/forest.jpeg" alt="Небо и ветви деревьев">
+    <img src="assets/images/forest.webp" alt="Небо и ветви деревьев" width="1280" height="960" loading="lazy" decoding="async">
     <div class="nature-caption">Пространство, тишина, внимание к себе.</div>
   </div>
 </section>
@@ -359,22 +359,22 @@
 
 <script>
 const certificates = [
-  { file: "01.png"},
-  { file: "02.png"},
-  { file: "03.png"},
-  { file: "04.png"},
-  { file: "05.png"},
-  { file: "06.png"},
-  { file: "07.png"},
-  { file: "08.png"},
-  { file: "09.png"},
-  { file: "10.png"},
-  { file: "11.png"},
-  { file: "12.png"},
-  { file: "13.png"},
-  { file: "14.png"},
-  { file: "15.png"},
-  { file: "16.png"},
+  { file: "01.webp"},
+  { file: "02.webp"},
+  { file: "03.webp"},
+  { file: "04.webp"},
+  { file: "05.webp"},
+  { file: "06.webp"},
+  { file: "07.webp"},
+  { file: "08.webp"},
+  { file: "09.webp"},
+  { file: "10.webp"},
+  { file: "11.webp"},
+  { file: "12.webp"},
+  { file: "13.webp"},
+  { file: "14.webp"},
+  { file: "15.webp"},
+  { file: "16.webp"},
 ];
 
 const stage=document.getElementById("certificate-stage");
@@ -404,13 +404,16 @@ function renderCertificates(){
     figure.className = "certificate-slide" + (index === 0 ? " active" : "");
 
     const img = document.createElement("img");
-    img.src = `assets/images/certificates/${item.file}`;
+    const fullSrc = `assets/images/certificates/${item.file}`;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.src = `assets/images/certificates/thumbs/${item.file}`;
     img.alt = `Сертификат № ${index + 1}`;
     img.loading = index === 0 ? "eager" : "lazy";
     img.draggable = false;
 
     img.addEventListener("click", () =>
-      openCertificate(img.src, img.alt)
+      openCertificate(fullSrc, img.alt)
     );
 
     figure.appendChild(img);
