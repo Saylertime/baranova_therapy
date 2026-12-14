@@ -271,6 +271,81 @@
 </style>
   <script defer src="/assets/js/analytics.js"></script>
 
+
+<style id="accessibility-improvements">
+  /* Контрастность подписей */
+  figcaption,
+  .certificate-counter,
+  .nature-caption {
+    color: #4b5e50;
+  }
+
+  blockquote small {
+    color: #4b5e50;
+  }
+
+  /* Увеличенная область нажатия */
+  .certificate-dots {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .certificate-dot,
+  .certificate-dot.active {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    flex: 0 0 24px;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+    cursor: pointer;
+  }
+
+  .certificate-dot::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #84988a;
+    transform: translate(-50%, -50%);
+  }
+
+  .certificate-dot.active::after {
+    width: 11px;
+    height: 11px;
+    background: #365b43;
+  }
+
+  .certificate-dot:focus-visible {
+    outline: 2px solid #365b43;
+    outline-offset: 2px;
+  }
+</style>
+
+
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+
+<style id="accessibility-final">
+  body figure figcaption,
+  body figcaption,
+  section.quote small {
+    color: #304638 !important;
+    opacity: 1;
+  }
+</style>
+
 </head>
 <body>
 <header>
