@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baranova-therapy.ru/sitemap.xml

@@ -15,6 +15,23 @@ def index():
     return send_file(BASE_DIR / "index.html")
 
 
+
+@app.route("/robots.txt")
+def robots():
+    return send_file(
+        BASE_DIR / "robots.txt",
+        mimetype="text/plain"
+    )
+
+
+@app.route("/sitemap.xml")
+def sitemap():
+    return send_file(
+        BASE_DIR / "sitemap.xml",
+        mimetype="application/xml"
+    )
+
+
 if __name__ == "__main__":
     app.run(
         host="0.0.0.0",

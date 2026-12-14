@@ -1,0 +1,9 @@
+
+# IDE
+.idea/
+
+# Backup files
+*.bak
+
+# macOS
+.DS_Store

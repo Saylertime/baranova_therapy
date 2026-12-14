@@ -4,8 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f7f8f5">
-  <meta name="description" content="Анна Баранова — клинический психолог, психотерапевт. Индивидуальное и семейное психологическое консультирование.">
-  <title>Анна Баранова — психолог, психотерапевт</title>
+  <meta name="description" content="Клинический психолог Анна Баранова, магистр МГУ. Онлайн-консультации на русском языке. Работа с тревогой, депрессией, последствиями травмы и жизненными кризисами.">
+  <title>Анна Баранова — клинический психолог онлайн, магистр МГУ</title>
+  <link rel="canonical" href="https://baranova-therapy.ru/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Анна Баранова">
+  <meta property="og:title" content="Анна Баранова — клинический психолог онлайн">
+  <meta property="og:description" content="Индивидуальное и семейное психологическое консультирование. Магистр факультета психологии МГУ.">
+  <meta property="og:url" content="https://baranova-therapy.ru/">
+  <meta property="og:image" content="https://baranova-therapy.ru/assets/images/anna.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://baranova-therapy.ru/#person",
+    "name": "Анна Баранова",
+    "url": "https://baranova-therapy.ru/",
+    "image": "https://baranova-therapy.ru/assets/images/anna.jpg",
+    "jobTitle": "Клинический психолог",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Московский государственный университет имени М. В. Ломоносова"
+    },
+    "knowsLanguage": "ru",
+    "knowsAbout": [
+      "Клиническая психология",
+      "Нарративная практика",
+      "Психологическое консультирование",
+      "Психология здоровья"
+    ]
+  }
+  </script>
 
   <style>
     :root{
@@ -162,6 +196,11 @@
 
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   </style>
+
+  <!-- Analytics -->
+  <link rel="stylesheet" href="/assets/css/analytics.css">
+  <script defer src="/assets/js/analytics.js"></script>
+
 </head>
 <body>
 <header>
@@ -173,7 +212,7 @@
       <a href="#certificates">Сертификаты</a>
       <a href="#process">Консультация</a>
       <a href="#prices">Стоимость</a>
-      <a class="mini" href="#contacts">Записаться</a>
+      <a class="mini" href="#contacts" data-analytics="booking_click">Записаться</a>
     </nav>
   </div>
 </header>
@@ -193,7 +232,7 @@
       <p>Для меня важно, чтобы в процессе терапии можно было чувствовать себя не оцениваемым, разбираемым по косточкам, но услышанным и понятым. Я стараюсь, чтобы каждая сессия была логически завершенной и продвигала на пути к желаемым изменениям.</p>
     </div>
     <div class="actions">
-      <a class="btn" href="https://t.me/annab0024" target="_blank" rel="noopener">Записаться</a>
+      <a class="btn" href="https://t.me/annab0024" target="_blank" rel="noopener" data-analytics="booking_click telegram_click">Записаться</a>
       <a class="textlink" href="#prices">Стоимость</a>
       <a class="textlink" href="#process">Как проходит консультация →</a>
     </div>
@@ -292,20 +331,26 @@
       <div class="contact-head">
         <div class="tag">Контакты</div>
         <h2>Можно начать с короткого сообщения</h2>
-        <a class="btn" href="https://t.me/annab0024" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn" href="https://t.me/annab0024" target="_blank" rel="noopener" data-analytics="telegram_click">Написать в Telegram</a>
       </div>
       <div class="contact-list">
-        <a href="tel:+79055544927"><small>Телефон</small><span>+7 905 554 49 27</span></a>
-        <a href="mailto:kafka0024@yandex.ru"><small>Почта</small><span>kafka0024@yandex.ru</span></a>
-        <a href="https://t.me/anna_timetable_bot" target="_blank" rel="noopener"><small>Telegram для записи</small><span>@anna_timetable_bot</span></a>
-        <a href="https://t.me/annab0024" target="_blank" rel="noopener"><small>Telegram</small><span>@annab0024</span></a>
+        <a data-analytics="phone_click" href="tel:+79055544927"><small>Телефон</small><span>+7 905 554 49 27</span></a>
+        <a data-analytics="email_click" href="mailto:kafka0024@yandex.ru"><small>Почта</small><span>kafka0024@yandex.ru</span></a>
+        <a data-analytics="booking_bot_click" href="https://t.me/anna_timetable_bot" target="_blank" rel="noopener"><small>Telegram для записи</small><span>@anna_timetable_bot</span></a>
+        <a data-analytics="telegram_click" href="https://t.me/annab0024" target="_blank" rel="noopener"><small>Telegram</small><span>@annab0024</span></a>
       </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">Анна Баранова · клинический психолог, психотерапевт</div></footer>
+<footer><div class="wrap">Анна Баранова · клинический психолог, психотерапевт
+<br>
+<button type="button" id="cookie-settings"
+        class="cookie-settings">
+    Настройки cookies
+</button>
+</div></footer>
 
 <div class="lightbox" id="certificate-lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр сертификата">
   <button class="lightbox-close" type="button" aria-label="Закрыть">×</button>
@@ -393,5 +438,20 @@ function closeCertificate(){if(!lightbox)return;lightbox.classList.remove("open"
 closeButton?.addEventListener("click",closeCertificate);lightbox?.addEventListener("click",e=>{if(e.target===lightbox)closeCertificate()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCertificate();if(e.key==="ArrowLeft")showCertificate(currentCertificate-1);if(e.key==="ArrowRight")showCertificate(currentCertificate+1)});
 renderCertificates();
 </script>
+
+<div id="cookie-banner" class="cookie-banner"
+     role="region" aria-label="Настройки cookies" hidden>
+    <p>
+        Мы используем аналитические cookies Google Analytics
+        и Яндекс Метрики, чтобы оценивать посещаемость сайта
+        и улучшать его работу. Вы можете принять или
+        отклонить их использование.
+    </p>
+    <div class="cookie-actions">
+        <button type="button" id="cookie-accept">Принять</button>
+        <button type="button" id="cookie-reject">Отклонить</button>
+    </div>
+</div>
+
 </body>
 </html>
